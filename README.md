@@ -47,3 +47,14 @@ faraday-review shadow-run --repository owner/repo --pr 42 \
 `docs/ARCHITECTURE.md`, `docs/THREAT_MODEL.md`, `docs/DEPLOYMENT.md`,
 `docs/ROLLBACK.md`, `docs/GITHUB_PERMISSIONS.md`,
 `docs/OPERATING_MODEL.md`, `docs/DISCOVERY.md`, `docs/PHASE_2_INPUTS.md`.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE). Copyright (c) 2026 Tom Rivera.
+
+The license covers everything in this repository, including the contract
+schemas vendored under `src/faraday_review/schemas/` (from
+`tomrivera-ops/agent-contracts` v0.4.0) and the policy-bundle test fixtures
+under `tests/determinism/golden/`. Both have the same copyright holder.
+It grants no rights in any other repository, including the upstream
+`agent-contracts` and `faraday-governance` sources.
